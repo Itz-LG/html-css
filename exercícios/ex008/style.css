@@ -1,0 +1,33 @@
+@charset "UTF-8";
+body {
+    font: 3.5em Arial, Helvetica, sans-serif;
+    background-color: #95eb9cdc;
+}
+
+#principal {
+    color: darkgreen;
+    text-decoration: underline;
+}
+
+.h1 {
+    font-style: italic;
+}
+
+.basico {
+    color: green;
+    text-indent: 0.5em;
+}
+
+.intermediario {
+    color: rgb(206, 142, 24);
+    text-indent: 0.5em;    
+}
+
+.avancado {
+    color: red;
+    text-indent: 0.5em;
+}
+p {
+    background-color: white;
+    text-indent: 1em;
+}
