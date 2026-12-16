@@ -17,6 +17,7 @@ html {
 
 body {
     background-color:#a4d7e7;
+    margin: 0px;
 }
 
 :root {
@@ -48,7 +49,7 @@ h3 {
 
 nav {
     background-color: var(--cor003);
-    color:white;
+    color:blue;
     padding:10px;
     margin:auto;
     font-family: var(--fonte-regular);
@@ -58,6 +59,7 @@ nav > a {
     text-decoration: none;
     padding: 9px;
     font-size: 0.6em;
+    transition: 0.5s;
 }
 
 nav > a:visited {
@@ -66,12 +68,11 @@ nav > a:visited {
 
 nav > a:hover {
     background-color: var(--cor002);
-    transition: 0.5s;
     color: white;
 }
 
 main {
-    min-width:320px;
+    min-width:290px;
     max-width:800px;
     margin:auto;
     background-color: var(--cor001);
