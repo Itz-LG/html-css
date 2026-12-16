@@ -1,0 +1,142 @@
+@charset "UTF-8";
+@font-face {
+    font-family:'Regular';
+    src: url(fontes/PressStart2P-Regular.ttf) format('truetype');
+        font-weight: normal;
+    font-style:normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url(fontes/Roboto-VariableFont_wdth\,wght.ttf) format('truetype');
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color:#a4d7e7;
+}
+
+:root {
+    --fonte-regular: 'Regular', sans-serif;
+    --fonte-roboto: 'Roboto', sans-serif;
+    --cor001: #F1F2EB;
+    --cor002: #118AB2;
+    --cor003: #011936;
+}
+
+header {
+    background-color: var(--cor003);
+    color: white;
+    padding:20px;
+    margin:auto;
+    text-align: center;
+    font-family: var(--fonte-regular);
+    font-size: 0.8em;
+}
+
+h1, h2 {
+    font-family: var(--fonte-regular);
+}
+
+h3 {
+    font-family: var(--fonte-regular);
+    font-size: 0.85em;
+}
+
+nav {
+    background-color: var(--cor003);
+    color:white;
+    padding:10px;
+    margin:auto;
+    font-family: var(--fonte-regular);
+}
+
+nav > a {
+    text-decoration: none;
+    padding: 9px;
+    font-size: 0.6em;
+}
+
+nav > a:visited {
+    color: blue;
+}
+
+nav > a:hover {
+    background-color: var(--cor002);
+    transition: 0.5s;
+    color: white;
+}
+
+main {
+    min-width:320px;
+    max-width:800px;
+    margin:auto;
+    background-color: var(--cor001);
+    padding: 50px;
+}
+
+main a {
+    font-weight: bold;
+    font-family: var(--fonte-regular);
+    text-decoration: none;
+    padding: 2px 4px;
+    font-size: 0.7em;
+}
+
+main a:visited {
+    color: black;
+}
+
+main img {
+    width:100%;
+}
+
+main img.pequena {
+    max-width: 350px;
+    display: block;
+    margin: auto;
+}
+
+main p {
+    font-size: 1.2em;
+    font-family: var(--fonte-roboto);
+    text-indent: 20px;
+}
+
+div.video {
+    background-color: var(--cor003);
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    position: relative;
+    padding-bottom: 58%;
+}
+
+div.video > iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+ul {
+    font-size: 1.2em;
+    font-family: var(--fonte-roboto);
+    background-color: #93b4be;
+    border-radius: 10px;
+    padding: 10px;
+    list-style-position: inside;
+}
+footer {
+    background-color: var(--cor002);
+    padding: 8px;
+    border-radius: 10px;
+}
+
+footer > p {
+    font-family: var(--fonte-regular);
+    font-size: 0.7em;
+}
