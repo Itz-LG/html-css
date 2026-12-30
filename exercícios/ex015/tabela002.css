@@ -19,3 +19,13 @@ td, th {
     width: 100px;
     padding: 10px;
 }
+
+col.cnome, col.cidade {
+    background-color: lightgray;
+}
+
+caption {
+    border: 1px solid black;
+    width: 500px;
+    padding: 10px;
+}
